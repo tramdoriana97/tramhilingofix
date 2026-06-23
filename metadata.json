@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Paraphrase & Vocab Analyzer",
+  "description": "Công cụ dành cho giảng viên và học sinh phân tích kỹ thuật Paraphrase giữa bài học Reading/Listening và câu hỏi của kỳ thi IELTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
